@@ -1,6 +1,6 @@
-# Audio Note-Taking Assistant
+# Note-Taking Assistant
 
-A full-stack studying tool that helps users generate, save, and manage notes from audio files to boost productivity.
+A full-stack studying tool that helps users generate, save, and edit notes from audio files.
 
 ## Features
 - Generates notes from audio using OpenAI API
@@ -14,5 +14,3 @@ A full-stack studying tool that helps users generate, save, and manage notes fro
 - Firebase
 - OpenAI API
 
-## Notes
-Designed to assist students and professionals in efficiently converting spoken content into editable, shareable notes.
